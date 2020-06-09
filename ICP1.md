@@ -18,7 +18,7 @@ Implementation:
 
 Screenshot:
 
-![](<a href="https://ibb.co/F8PjM6D"><img src="https://i.ibb.co/QY51R9K/Screenshot-276.png" alt="Screenshot-276" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>image uploader</a><br />)
+<a href="https://ibb.co/F8PjM6D"><img src="https://i.ibb.co/QY51R9K/Screenshot-276.png" alt="Screenshot-276" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>image uploader</a><br />
 
 Question 3:  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
 
@@ -28,3 +28,4 @@ Implementation:
 
 Screenshot: 
 
+<a href="https://ibb.co/ykwhLqw"><img src="https://i.ibb.co/vd7s2k7/Screenshot-275.png" alt="Screenshot-275" border="0"></a>
