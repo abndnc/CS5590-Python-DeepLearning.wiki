@@ -18,7 +18,7 @@ Implementation:
 
 Screenshot:
 
-![](https://ibb.co/ykwhLqw)
+![](<a href="https://ibb.co/F8PjM6D"><img src="https://i.ibb.co/QY51R9K/Screenshot-276.png" alt="Screenshot-276" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>image uploader</a><br />)
 
 Question 3:  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
 
