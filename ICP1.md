@@ -18,7 +18,7 @@ Implementation:
 
 Screenshot:
 
-![](https://ibb.co/F8PjM6D)
+![](https://ibb.co/ykwhLqw)
 
 Question 3:  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
 
@@ -26,4 +26,5 @@ Implementation:
 
 -After getting a sentence from user, I check if the string includes any words "python". Then, I use if-else statement to separate two different condition, either the sentence needs to be modified or not. If yes, the sentence is modified by using simple replace method.
 
-![](https://ibb.co/ykwhLqw) 
+Screenshot: 
+
