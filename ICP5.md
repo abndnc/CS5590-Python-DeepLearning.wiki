@@ -18,8 +18,6 @@ https://umkc.box.com/s/ohp4ys6b1gv1qa8wxh7infnzw13vjeso
 
 Implementation: All the necessary libraries are imported for regression modeling. The correlation chart is plotted to see the relationship between all of the elements. The three top most correlated features are alcohol, sulphates and citric acid. Then, the null value is removed and the data is split into training and testing set. The R^2 and RMSE are calculated in the end.
 
-<a href="https://ibb.co/5KC5FKF"><img src="https://i.ibb.co/Drm7prp/Screenshot-392.png" alt="Screenshot-392" border="0"></a>
-
 <a href="https://ibb.co/6FxcJq1"><img src="https://i.ibb.co/VTZ0pkQ/Screenshot-393.png" alt="Screenshot-393" border="0"></a>
 
 <a href="https://ibb.co/GnGTGMm"><img src="https://i.ibb.co/8NGcGxk/Screenshot-394.png" alt="Screenshot-394" border="0"></a>
@@ -27,4 +25,6 @@ Implementation: All the necessary libraries are imported for regression modeling
 <a href="https://ibb.co/qR6SjY5"><img src="https://i.ibb.co/cNqB3hL/Screenshot-395.png" alt="Screenshot-395" border="0"></a>
 
 <a href="https://ibb.co/m6HBY0t"><img src="https://i.ibb.co/86jBRb2/Screenshot-396.png" alt="Screenshot-396" border="0"></a>
+
+<a href="https://ibb.co/5KC5FKF"><img src="https://i.ibb.co/Drm7prp/Screenshot-392.png" alt="Screenshot-392" border="0"></a>
 
