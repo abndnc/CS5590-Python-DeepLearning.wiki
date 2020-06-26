@@ -28,6 +28,11 @@ Implementation: After getting all the libraries imported and reading the data se
 
 <a href="https://ibb.co/HPHpNKX"><img src="https://i.ibb.co/T0gqKwr/Screenshot-444.png" alt="Screenshot-444" border="0"></a>
 
-Then, Silhouette score for 3 clusters was calculated. Scaling feature was also applied to see if it could improve the score.
+Then, Silhouette score for 3 clusters was calculated. Scaling feature was also applied to see if it could improve the score. PCA was applied to the data set and kmean algorithm was also added with k = 4 according to the graph. The result was slightly better.
+
+<a href="https://ibb.co/HzKJGzf"><img src="https://i.ibb.co/1q0SRqt/Screenshot-442.png" alt="Screenshot-442" border="0"></a>
 
 <a href="https://ibb.co/f4cLB39"><img src="https://i.ibb.co/5B7wtQk/Screenshot-447.png" alt="Screenshot-447" border="0"></a>
+
+<a href="https://ibb.co/zZ52dyL"><img src="https://i.ibb.co/PgYWk7b/Screenshot-448.png" alt="Screenshot-448" border="0"></a>
+
