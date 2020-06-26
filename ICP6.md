@@ -27,3 +27,7 @@ Implementation: After getting all the libraries imported and reading the data se
 <a href="https://ibb.co/fQ49bx7"><img src="https://i.ibb.co/yVWpDQJ/Screenshot-441.png" alt="Screenshot-441" border="0"></a>
 
 <a href="https://ibb.co/HPHpNKX"><img src="https://i.ibb.co/T0gqKwr/Screenshot-444.png" alt="Screenshot-444" border="0"></a>
+
+Then, Silhouette score for 3 clusters was calculated. Scaling feature was also applied to see if it could improve the score.
+
+<a href="https://ibb.co/xs9cxQh"><img src="https://i.ibb.co/ZJ4wqCd/Screenshot-443.png" alt="Screenshot-443" border="0"></a>
