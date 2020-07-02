@@ -18,4 +18,14 @@ from sklearn.preprocessing import StandardScaler
 
 sc =StandardScaler()
 
-Implementation: 
+Implementation: Since almost all of the data involved to integer, the value in diagnose column needed to be modified from a single letter to binary value 0 and 1. Then, we could feed the data to the model and got an accuracy of 90%
+
+<img src="https://img.imageupload.net/2020/07/02/Screenshot-525.png" alt="Screenshot (525)" border="0">
+
+<img src="https://img.imageupload.net/2020/07/02/Screenshot-526.png" alt="Screenshot (526)" border="0">
+
+After scaling the data, the accuracy increased to 96% which is a great improvement.
+
+<img src="https://img.imageupload.net/2020/07/02/Screenshot-527.png" alt="Screenshot (527)" border="0">
+
+<img src="https://img.imageupload.net/2020/07/02/Screenshot-528.png" alt="Screenshot (528)" border="0">
