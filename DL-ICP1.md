@@ -2,7 +2,7 @@
 
 a.Add more Dense layers to the existing code and check how the accuracy changes.
 
-Implementation: Originally, the accuracy score was 67%. After adding one more layer that has 10 neurons, the score improved to 70% which is an improvement.
+Implementation: Originally, the accuracy score was 68%. After adding one more layer that has 10 neurons, the score improved to 70% which is an improvement.
 
 <img src="https://img.imageupload.net/2020/07/02/Screenshot-537.png" alt="Screenshot (537)" border="0">
 
