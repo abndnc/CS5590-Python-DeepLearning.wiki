@@ -46,7 +46,7 @@ After analysing the data set, we saw that there was imbalance from the number of
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/score.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1Q1/confusionmatrix.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/confusionmatrix.png)
 
 The unbalanced would affect the accuracy of classifying the minor group since there was very little data in the minor group. Hence, we decided to deal with the unbalanced data by resampling the data set. The process of handling unbalanced data included randomly dropping out a number of instances in the major group and randomizing both groups together to get a new data set to train with. The result turned out with quite positive scores.
 
