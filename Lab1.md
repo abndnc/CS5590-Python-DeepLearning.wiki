@@ -259,3 +259,29 @@ It's called **Gaussian NB** because it assumes the distribution of likelihood of
 kNN classified an object by a majority vote of the object's neighbours, in the space of input parameters. The object is assigned to the class which is most common among its k (an integer specified by human) nearest neighbour. It is a non-parametric, lazy algorithm. It's non-parametric since it does not make any assumption on data distribution (the data does not have to be normally distributed). It is lazy since it does not really learn any model and make generalization of the data (It does not train some parameters of some function where input X gives output y).<br>
 
 ![kNN](https://anniepyim.github.io/kaggle_images/kNN.png)
+
+# 3. Support Vector Machine
+Support Vector Machine (SVM) constructs a hyperplane (or a set of hyperplanes in higher dimensional space) in the feature space, that could separate objects into classes. A good hyperplane is the one that has the largest distance to the nearest training data-point of any class. Those nearest training data points are called Support Vectors.
+![SVM](https://anniepyim.github.io/kaggle_images/SVM_1.png)
+* H1 is not a good hyperplane as it doesn't separate the classes
+* H2 does but only with small margin
+* H3 separates them with maximum margin (distance)
+
+### Parameters of SVM
+There are three main parameters which we could play with when constructing a SVM classifier:
+
+* Type of kernel
+* Gamma value
+* C value
+
+## Report
+The accuracy of the built model using different evaluation metrics:
+
+|Algorithm | Jaccard |	F1-score	|
+|------|------|------|
+|Naive Bayes	|0.67	|0.69	|
+|kNN	|0.79	|0.78	|
+|Linear SVM	|0.74	|0.63	|
+|Non-Linear SVM|0.80	|0.76	|
+
+Video: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6078d088-5360-4099-a2d8-abf00111ba4b
