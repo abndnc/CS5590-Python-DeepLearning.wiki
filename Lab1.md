@@ -2,7 +2,7 @@ It  is  important  that  credit  card  companies  are  able  to  recognize  frau
 
 Description of the dataset
 
-1)Time: Number of seconds elapsed between this transaction and the first transaction in the dataset
+1)Time: Number of seconds elapsed between this transaction and the first transaction in the data set
 
 2)V1-V28: Result  of  a  PCA  Dimensionality  reduction  to  protect  user  identities  and sensitive features
 
@@ -10,7 +10,7 @@ a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest
 
 b)Visualize the number of samples per class (This is a binary classification, 0: Non-Fraud and 1: Fraud) and report your observation
 
-c)This dataset is unbalanced meaning we don’t have equal number of samples per class. Consequently, we need specific techniques when dealing with unbalanced dataset. Please study one of the techniquesor challenges we face while working on unbalanced datasetand discuss it shortly.
+c)This data set is unbalanced meaning we don’t have equal number of samples per class. Consequently, we need specific techniques when dealing with unbalanced data set. Please study one of the techniques or challenges we face while working on unbalanced dataset and discuss it shortly.
 
 Implementation: The first thing we needed to do was to analysis our data set.
 
