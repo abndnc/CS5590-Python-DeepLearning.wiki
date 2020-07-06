@@ -24,7 +24,7 @@ Implementation: The first thing we needed to do was to analysis our data set.
 
 <img src="https://img.imageupload.net/2020/07/06/Screenshot-550.png" alt="Screenshot (550)" border="0">
 
-It was is a very big data set and there was a massive imbalance between two kind of data in this set. The correlation matrix indicated that there was barely any connection between V features but all of them were more or less related to "amount" and "time" features. Hence, all of them were kept to train the model. Random Forest Classifier was used. Despite that the result had very high accuracy and precision score (> 96%), the rest were not that great due to imbalance data that the minor group doesn't get classified correctly.
+There was a massive imbalance between two kind of data in this set. The correlation matrix indicated that there was barely any connection between V features but all of them were more or less related to "amount" and "time" features. Hence, all of them were kept to train the model. Random Forest Classifier was used. Despite that the result had very high accuracy and precision score (> 96%), the rest were not that great due to imbalance data that the minor group doesn't get classified correctly.
 
 <img src="https://img.imageupload.net/2020/07/06/Screenshot-551.png" alt="Screenshot (551)" border="0">
 
@@ -34,7 +34,7 @@ It was is a very big data set and there was a massive imbalance between two kind
 
 <img src="https://img.imageupload.net/2020/07/06/Screenshot-554.png" alt="Screenshot (554)" border="0">
 
-To deal with the imbalance issue, resampling was appropriate method for this case since there is so much data and it caused slow run time and excessive storage that being used. By randomly remove the data in major group and combine them with the minor one, we had a better data set to train the model. It turned out that the result is much improved with all of the scored got balanced as well.
+To deal with the imbalance issue, resampling was appropriate method for this case since it was easy to handle. By randomly remove the data in major group and combine them with the minor one, we had a better data set to train the model. It turned out that the result is much improved with all of the scored got balanced as well.
 
 <img src="https://img.imageupload.net/2020/07/06/Screenshot-555.png" alt="Screenshot (555)" border="0">
 
