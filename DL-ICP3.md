@@ -12,7 +12,7 @@
 
 Implementation:
 
-1. The tasks that need to be done to fix the errors are importing pad_sequences, assigning a correct value to input_dim and change activation from 'sigmoid' to 'softmax' for multi-class classification instead of binary one from 'sigmoid'. Also, accuracy and lost score are also plotted. One instance is used for prediction evaluating.
+1. The tasks that need to be done to fix the errors were importing pad_sequences, assigning a correct value to input_dim and change activation from 'sigmoid' to 'softmax' for multi-class classification instead of binary one from 'sigmoid'. Also, accuracy and lost score were also plotted. One instance was used for prediction evaluating.
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-1%20(1).png)
 
@@ -21,3 +21,21 @@ Implementation:
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-1%20(3).png)
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-1%20(4).png)
+
+2. After adding embedding layer, the runtime increased greatly. Accuracy and lost did not improve over the number of epochs as great as the previous model(very slow in fact).
+
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-2%20(1).png)
+
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-2%20(2).png)
+
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-2%20(3).png)
+
+3. Same model and process as the first one but for 20newsgroups data set instead.
+
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-3%20(1).png)
+
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-3%20(2).png)
+
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-3%20(3).png)
+
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-3%20(4).png)
