@@ -30,7 +30,7 @@ Implementation:
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-2%20(3).png)
 
-3. Same model and process as the first one but for 20newsgroups data set instead.
+3. Same model and process as the first model but for 20newsgroups data set instead. The result was quite positive as the first model.
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP3/pictures/ICP3-3%20(1).png)
 
