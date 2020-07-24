@@ -26,7 +26,7 @@ Loss and accuracy were also plotted by using history object.
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP6/pictures/6.png)
 
-The progress was repeated on the denoisening autoencoder. The tested picture after reconstruction somehow was blurrier than the previous one with the noise. The different result was well indicated when plotting the loss and accuracy.
+The progress was repeated on the denoisening autoencoder. The tested picture after reconstruction somehow was blurrier than the previous one with the noise. A different result was well indicated when plotting the loss and accuracy.
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/DL-ICP6/pictures/7.png)
 
