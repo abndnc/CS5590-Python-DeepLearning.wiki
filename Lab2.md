@@ -247,7 +247,7 @@ We need to pre-process the input the same way we did the train data and use it t
 ### Video Link for Q4 - 
 https://drive.google.com/file/d/1PjU-feUzsuqGogrV8ugCGiqLEEUK11sg/view?usp=sharing
 
-# Q5
+Q5
 
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_2/1.PNG)
 
